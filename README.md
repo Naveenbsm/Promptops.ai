@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # PromptOps AI Prototype — Local Setup
 
 ## Quick Start
@@ -67,3 +68,6 @@ Edit `index.html` directly. Changes appear immediately — just refresh the brow
 
 ---
 **Happy exploring!** 🚀
+=======
+# Promptops.ai
+>>>>>>> 1738f382cf91bbda9622086d1a28f38dca023cdb
